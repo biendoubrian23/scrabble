@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+*.egg
+dist/
+build/
+*.whl
+
+# Node
+node_modules/
+.next/
+out/
+.turbo/
+
+# Database
+*.db
+*.sqlite3
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Binaries / build artifacts
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.obj
+*.pdb
+
+# Logs
+*.log
+npm-debug.log*
+
+# Compiled Python
+*.pyc
+
+# Dictionnaire (gros fichier, régénérable)
+# backend/data/dictionnaire_ods.txt

@@ -1,0 +1,79 @@
+Scrabble – stratégie linguistique et optimisation
+Ce que le jeu teste
+
+raisonnement lexical
+
+optimisation combinatoire
+
+stratégie de plateau
+
+gestion du hasard (tirage des lettres)
+
+Variables que tu peux contrôler
+
+dictionnaire utilisé
+
+nombre de joueurs
+
+tirage des lettres (aléatoire ou identique pour tous)
+
+limite de temps par coup
+
+nombre maximal de tours
+
+stratégie d’échange de lettres autorisée
+
+accès ou non à l’historique complet
+
+Métriques intéressantes
+performance brute
+
+score final moyen
+
+taux de victoire
+
+marge moyenne de victoire
+
+efficacité linguistique
+
+longueur moyenne des mots
+
+fréquence des mots rares
+
+diversité lexicale
+
+taux d’utilisation des lettres difficiles (Q, Z, J)
+
+stratégie de plateau
+
+utilisation des cases premium
+
+fréquence d’ouverture du plateau
+
+capacité à bloquer l’adversaire
+
+création de mots parallèles
+
+gestion du rack
+
+nombre d’échanges de lettres
+
+qualité moyenne du rack conservé
+
+fréquence de conservation des blanks
+
+robustesse
+
+performance selon le tirage
+
+variance des scores
+
+comportements émergents possibles
+
+IA très opportuniste (score immédiat)
+
+IA conservatrice (préserve les bonnes lettres)
+
+IA agressive (ouvre le plateau)
+
+IA défensive (bloque les bonus)
